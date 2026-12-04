@@ -1,0 +1,18 @@
+[versions]
+spotless = "8.10.4"
+checkstyleTools = "14.4.0"
+junit = "6.1.3"
+assertj = "4.0.0-M1"
+mockito = "5.24.0"
+junitPioneer = "2.3.0"
+slf4j = "2.0.20"
+annotations = "26.1.0"
+
+[libraries]
+slf4jApi = { group = "org.slf4j", name = "slf4j-api", version.ref = "slf4j" }
+annotations = { group = "org.jetbrains", name = "annotations", version.ref = "annotations" }
+build-spotless = { module = "com.diffplug.spotless:com.diffplug.spotless.gradle.plugin", version.ref = "spotless" }
+checkstyleTools = { group = "com.puppycrawl.tools", name = "checkstyle", version.ref = "checkstyleTools" }
+
+[plugins]
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }

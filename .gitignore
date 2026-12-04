@@ -1,0 +1,46 @@
+# include specific folders in .idea/
+!.idea
+.idea/*
+!/.idea/copyright
+.idea/copyright/*
+!/.idea/copyright/VersionUp.xml
+!/.idea/copyright/profiles_settings.xml
+
+# gradle
+.gradle/
+build/
+/.kotlin
+/build-extensions/.kotlin
+
+# gradle build scans
+/gradle.tos.agree
+
+# fleet
+.fleet/
+
+# eclipse
+*.classpath
+*.project
+*.settings
+/bin/
+/subprojects/*/bin/
+.metadata/
+atlassian-ide-plugin.xml
+
+# NetBeans
+.nb-gradle
+.nb-gradle-properties
+
+# Vim
+*.sw[nop]
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Textmate
+.textmate
+
+# macOS
+.DS_Store
