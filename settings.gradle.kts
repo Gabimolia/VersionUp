@@ -8,6 +8,8 @@ enableFeaturePreview("STABLE_CONFIGURATION_CACHE")
 enableFeaturePreview("NO_IMPLICIT_LOOKUP_IN_PARENT_PROJECTS")
 enableFeaturePreview("ENHANCED_GRAPH_ORDERING")
 
+rootProject.name = "versionup-root"
+
 pluginManagement {
   includeBuild("build-logic")
 }
