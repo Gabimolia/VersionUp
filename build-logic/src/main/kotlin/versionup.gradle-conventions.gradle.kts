@@ -90,7 +90,6 @@ tasks {
       events(*TestLogEvent.entries.toTypedArray())
       stackTraceFilters(TestStackTraceFilter.TRUNCATE)
     }
-    finalizedBy(jacocoTestReport)
   }
 
   checkstyle {
