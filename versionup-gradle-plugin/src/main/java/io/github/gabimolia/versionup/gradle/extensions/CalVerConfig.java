@@ -5,5 +5,10 @@
 
 package io.github.gabimolia.versionup.gradle.extension;
 
-public class CalVerExtension {
+import org.gradle.api.provider.Property;
+
+abstract public class CalVerConfig {
+
+  abstract public Property<String> format();
+
 }
