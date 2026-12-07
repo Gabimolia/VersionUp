@@ -1,13 +1,21 @@
 plugins {
-  id("java")
+  `java-gradle-plugin`
+  id("versionup.gradle-conventions")
 }
 
 dependencies {
-  testImplementation(platform("org.junit:junit-bom:6.0.0"))
-  testImplementation("org.junit.jupiter:junit-jupiter")
-  testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+  implementation(projects.versionupCore)
 }
 
-tasks.test {
-  useJUnitPlatform()
+gradlePlugin {
+  plugins {
+    create("versionUp") {
+      id = "io.github.gabimolia.versionup"
+      implementationClass =
+        "io.github.gabimolia.versionup.gradle.VersionUpPlugin"
+
+      displayName = "VersionUp"
+      description = "Effortless version management for Gradle."
+    }
+  }
 }
